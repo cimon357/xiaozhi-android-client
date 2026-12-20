@@ -48,7 +48,7 @@ jobs:
           echo 'android.namespace=com.lhht.flutter_pcm_player' >> "$GRADLE_PROPS"
 
       - name: Build APK (Debug Mode ARM64)
-        run: flutter build apk --debug --target-platform android-arm64
+        run: flutter build apk --debug --target-platform android-arm
 
       - name: Rename APK
         run: |
