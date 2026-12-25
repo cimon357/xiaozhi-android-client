@@ -1892,8 +1892,8 @@ class _SettingsScreenState extends State<SettingsScreen>
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               _buildCard(
-                title: 'Настройки Hiaozhi',
-                subtitle: 'Управление настройками сервиса Hiaozhi',
+                title: 'Настройки Xiaozhi',
+                subtitle: 'Управление настройками сервиса Xiaozhi',
                 actionButton: ElevatedButton.icon(
                   onPressed: _showAddXiaozhiConfigDialog,
                   icon: const Icon(Icons.add, color: Colors.white, size: 18),
@@ -1920,7 +1920,7 @@ class _SettingsScreenState extends State<SettingsScreen>
                     if (xiaozhiConfigs.isEmpty)
                       const Padding(
                         padding: EdgeInsets.all(16),
-                        child: Center(child: Text('Нет сервисов Hiaozhi, нажмите Добавить')),
+                        child: Center(child: Text('Нет сервисов, нажмите Добавить')),
                       )
                     else
                       ...xiaozhiConfigs.map(
@@ -2216,7 +2216,7 @@ class _SettingsScreenState extends State<SettingsScreen>
                     ),
                     const SizedBox(height: 8),
                     const Text(
-                      'Добавить новую настройку сервиса Hiaozhi',
+                      'Добавить новую настройку сервиса Xiaozhi',
                       style: TextStyle(color: Colors.grey, fontSize: 14),
                     ),
                     const SizedBox(height: 24),
@@ -2245,7 +2245,7 @@ class _SettingsScreenState extends State<SettingsScreen>
                       child: TextField(
                         controller: nameController,
                         decoration: InputDecoration(
-                          hintText: 'Например: Home Hiaozhi',
+                          hintText: 'Например: Home Xiaozhi',
                           hintStyle: TextStyle(color: Colors.grey.shade400),
                           contentPadding: const EdgeInsets.symmetric(
                             horizontal: 16,
@@ -2427,7 +2427,7 @@ class _SettingsScreenState extends State<SettingsScreen>
                         Navigator.pop(context);
                         ScaffoldMessenger.of(context).showSnackBar(
                           SnackBar(
-                            content: const Text('Сервис Hiaozhi добавлен'),
+                            content: const Text('Сервис добавлен'),
                             backgroundColor: Colors.green.shade600,
                             behavior: SnackBarBehavior.floating,
                             shape: RoundedRectangleBorder(
@@ -2521,7 +2521,7 @@ class _SettingsScreenState extends State<SettingsScreen>
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [
                         const Text(
-                          'Редактировать сервис Hiaozhi',
+                          'Редактировать сервис',
                           style: TextStyle(
                             fontSize: 22,
                             fontWeight: FontWeight.bold,
@@ -2537,7 +2537,7 @@ class _SettingsScreenState extends State<SettingsScreen>
                     ),
                     const SizedBox(height: 8),
                     const Text(
-                      'Изменение настроек Hiaozhi',
+                      'Изменение настроек',
                       style: TextStyle(color: Colors.grey, fontSize: 14),
                     ),
                     const SizedBox(height: 24),
@@ -2566,7 +2566,7 @@ class _SettingsScreenState extends State<SettingsScreen>
                       child: TextField(
                         controller: nameController,
                         decoration: InputDecoration(
-                          hintText: 'Например： Home Hiaozhi',
+                          hintText: 'Например： Home Xiaozhi',
                           hintStyle: TextStyle(color: Colors.grey.shade400),
                           contentPadding: const EdgeInsets.symmetric(
                             horizontal: 16,
@@ -2740,7 +2740,7 @@ class _SettingsScreenState extends State<SettingsScreen>
                         Navigator.pop(context);
                         ScaffoldMessenger.of(context).showSnackBar(
                           SnackBar(
-                            content: const Text('Сервис Hiaozhi обновлен'),
+                            content: const Text('Сервис обновлен'),
                             backgroundColor: Colors.green.shade600,
                             behavior: SnackBarBehavior.floating,
                             shape: RoundedRectangleBorder(
@@ -2826,7 +2826,7 @@ class _SettingsScreenState extends State<SettingsScreen>
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [
                         const Text(
-                          'Удалить сервис Hiaozhi',
+                          'Удалить сервис',
                           style: TextStyle(
                             fontSize: 22,
                             fontWeight: FontWeight.bold,
